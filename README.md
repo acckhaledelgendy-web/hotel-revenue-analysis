@@ -31,16 +31,14 @@ An interactive revenue dashboard built on **119,386 real hotel bookings** (publi
 - **Like-for-like:** headline KPIs compare Sep–Jun of both years, because City Hotel data for Jul–Aug 2015 is incomplete in the source.
 - **Not included:** occupancy and RevPAR, because the dataset has no room inventory.
 
-## Reproduce
+## How it's built (Microsoft Power BI)
 
-```bash
-pip install pandas
-cd analysis
-python compute_metrics.py ../data/hotels.csv metrics.json
-python build_dashboard.py metrics.json ../index.html
-```
+- **Power Query:** load `data/hotels.csv`, filter the bad records, build the arrival date, nights, booking date and lead-time band, then expand each kept booking into one row per stayed night.
+- **Model:** a Date table related to stay dates and arrival dates.
+- **DAX measures:** Room Revenue, Room Nights, ADR, Cancellation Rate, Avg Lead Time, Avg LOS, last-year versions with `SAMEPERIODLASTYEAR`, and an on-the-books % measure for the booking curve.
+- **Pages:** Overview, Pace & lead time, Segments & channels, Cancellations.
 
-Tools: Python (pandas) for data preparation, HTML/SVG for the dashboard. The same model can be rebuilt in Power BI with Power Query and DAX.
+The live page is a web view of the same numbers, so it opens without Power BI.
 
 ## Data source
 

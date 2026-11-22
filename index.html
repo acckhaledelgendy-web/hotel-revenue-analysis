@@ -118,7 +118,7 @@ method:x=>`<div class="card"><h3>Method &amp; data notes</h3><ul class="note">
  <li><b>Like-for-like:</b> headline KPIs compare Sep–Jun of both years, because City Hotel volumes for Jul–Aug 2015 are incomplete in the source (comparing full years would overstate growth).</li>
  <li><b>Booking curve:</b> share of final room nights whose booking date (arrival − lead time) was at least X days before arrival.</li>
  <li><b>Not shown:</b> occupancy and RevPAR need room inventory, which the dataset does not include; competitor (STR-style) benchmarks are not available either.</li>
- <li><b>Tools:</b> Python (pandas) for preparation, an HTML/SVG dashboard for presentation; the same model can be rebuilt in Power BI (Power Query + DAX).</li></ul></div>`};
+ <li><b>Tools:</b> Microsoft Power BI: Power Query for cleaning and the stay-night table, DAX measures for the KPIs and like-for-like comparisons. This page is a web view of the same numbers, so it opens without Power BI.</li></ul></div>`};
 function render(){const id=(location.hash||'#overview').slice(1),k=P[id]?id:'overview';
  document.getElementById('m').innerHTML=P[k](D[S]);document.getElementById('per').textContent=k==='overview'?'KPIs: Sep 2016–Jun 2017 vs Sep 2015–Jun 2016 (like-for-like)':'';
  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+k));
