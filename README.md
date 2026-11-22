@@ -31,15 +31,6 @@ An interactive revenue dashboard built on **119,386 real hotel bookings** (publi
 - **Like-for-like:** headline KPIs compare Sep–Jun of both years, because City Hotel data for Jul–Aug 2015 is incomplete in the source.
 - **Not included:** occupancy and RevPAR, because the dataset has no room inventory.
 
-## How it's built (Microsoft Power BI)
-
-- **Power Query:** load `data/hotels.csv`, filter the bad records, build the arrival date, nights, booking date and lead-time band, then expand each kept booking into one row per stayed night.
-- **Model:** a Date table related to stay dates and arrival dates.
-- **DAX measures:** Room Revenue, Room Nights, ADR, Cancellation Rate, Avg Lead Time, Avg LOS, last-year versions with `SAMEPERIODLASTYEAR`, and an on-the-books % measure for the booking curve.
-- **Pages:** Overview, Pace & lead time, Segments & channels, Cancellations.
-
-The live page is a web view of the same numbers, so it opens without Power BI.
-
 ## Data source
 
 Nuno Antonio, Ana de Almeida, Luis Nunes (2019). *Hotel booking demand datasets.* Data in Brief, 22, 41–49. https://doi.org/10.1016/j.dib.2018.11.126
