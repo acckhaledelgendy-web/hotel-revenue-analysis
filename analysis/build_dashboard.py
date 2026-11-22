@@ -47,6 +47,11 @@ HTML = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <meta property="og:title" content="Hotel Revenue Analysis | Khaled Elgendy">
 <meta property="og:description" content="Pace, lead time, segment mix and cancellations on 119k real hotel bookings, with what I would do as a revenue analyst.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://acckhaledelgendy-web.github.io/hotel-revenue-analysis/">
+<meta property="og:image" content="https://acckhaledelgendy-web.github.io/hotel-revenue-analysis/images/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{color-scheme:light;--bg:#f3f4f7;--surface-1:#fcfcfb;--line:#e4e4e0;--text-primary:#0b0b0b;--text-secondary:#52514e;--muted:#8a8984;
 --series-1:#2a78d6;--series-2:#eb6834;--good:#0ca30c;--critical:#d03b3b;--nav:#14213d;
